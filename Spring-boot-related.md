@@ -1,0 +1,17 @@
+spring-boot:run -Drun.jvmArguments="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005"
+
+swagger.enabled=true
+
+## MULTIPART (MultipartProperties)
+spring.http.multipart.max-file-size=5MB
+spring.http.multipart.max-request-size=5MB
+spring.http.multipart.enabled=true
+# Threshold after which files are written to disk.
+spring.http.multipart.file-size-threshold=2KB
+
+#For Ignoring Serializing of InputStream
+#spring.jackson.serialization.FAIL_ON_EMPTY_BEANS=false
+
+#FOR CORS
+security.basic.enabled=false
+
