@@ -1,4 +1,3 @@
-Welcome to the imp wiki!
 curl with post and file upload
 curl -v -H "Content-Type:multipart/form-data" -F "dctmConnectionModel=@mydata.json;type=application/json" -F "uploadFile=@C:/Users/Public/Pictures/Sample Pictures/sal5mb.docx;type=text/plain"  http://localhost:8080/TririgaDctmFile/uploadDocument
 
@@ -12,3 +11,5 @@ curl -v -H "Content-Type:multipart/form-data" -F "dctmConnectionModel=@mydata.js
 "action":"2",
 "requestParams":"jpdoc11,https://dev-dctmtri.wal-mart.com/jp/webtop/drl/objectId/0b015f958001e40d,wm_jp_work_complete"
 }
+
+@RequestPart DctmConnectionModel  dctmConnectionModel,@RequestPart (value="uploadFile") MultipartFile uploadFile
