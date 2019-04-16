@@ -1,7 +1,7 @@
 #!/bin/bash
 #!/usr/bin/awk -f
 
-# @Author:Salman Baig - vn501wo
+# @Author:Salman Baig
 
 ############################################## SCRIPT STARTS #################################################
 ################### FUNCTIONALITY TO CHECK MULTIPLE PROCESSES ###############################################
