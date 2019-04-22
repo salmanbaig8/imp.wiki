@@ -1,3 +1,12 @@
 Welcome to the imp wiki!
 LoadTesting using JUnits: https://dzone.com/articles/how-we-do-performance-testing-easily-efficiently-a
 
+UX Polymer:
+https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/IBM%20TRIRIGA1/page/UX%20Framework
+
+https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/IBM%20TRIRIGA1/page/UX%20Articles
+
+https://www.youtube.com/watch?v=69QPCkQNsJ8&list=PLftQU-0kO_HZGYTFSVaEzD-q_PYXLSWzC&index=2
+
+https://www.polymer-project.org
+
