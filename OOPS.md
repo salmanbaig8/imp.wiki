@@ -1,0 +1,1 @@
+Abstract: avoids creation of object of a particular class
