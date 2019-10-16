@@ -11,3 +11,5 @@ https://www.youtube.com/watch?v=69QPCkQNsJ8&list=PLftQU-0kO_HZGYTFSVaEzD-q_PYXLS
 https://www.polymer-project.org
 
 Jmeter: https://www.guru99.com/jmeter-performance-testing.html
+
+Java8 LocaldateTime: https://stackoverflow.com/questions/34605691/java-8-convert-given-time-and-time-zone-to-utc-time
