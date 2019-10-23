@@ -35,5 +35,18 @@ Inline - hive -e 'SELECT * from myTable'
 
 Moving data into Hadoop using Flume and Sqoop:
 Flume: A service for moving large amounts of data around a cluster soon after the data is produced
+-primary use case:
+Gathering log files from every machine in a cluster
+Transferring the data to a centralized persistent store e.g. HDFS
+Stream oriented dataflow:
+source....>logical node .....> sink
+ex: tail(access.log) ---> logicalNode ---> HDFS
+Tiers: Agent^tier, collector^tier, Storage^tier
 
-Scheduling and controlling Hadoop job execution using Oozie
+Sqoop: Transfers data bw Hadoop and RDB'S, uses mapreduce to import and export data
+
+Scheduling and controlling Hadoop job execution using Oozie:
+Collections of actions arranged in a Direct acyclic graph
+there is control dependency bw actions
+workflows are written in hPDL (xml)
+workflow actions start jobs in remote systems, the remote systems callback oozie to notify that the action has completed
