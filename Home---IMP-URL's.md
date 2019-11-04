@@ -14,3 +14,4 @@ https://www.polymer-project.org
 
 * Java8 LocaldateTime: https://stackoverflow.com/questions/34605691/java-8-convert-given-time-and-time-zone-to-utc-time
 * When not to use abstract class: https://dzone.com/articles/when-to-use-java-abstract-classes
+* https://dzone.com/articles/upload-large-file-in-spring-boot-2-application-usi
