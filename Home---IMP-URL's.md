@@ -16,3 +16,4 @@ https://www.polymer-project.org
 * When not to use abstract class: https://dzone.com/articles/when-to-use-java-abstract-classes
 * https://dzone.com/articles/upload-large-file-in-spring-boot-2-application-usi
 * https://www.windows-commandline.com/how-to-create-large-dummy-file/
+* https://www.java-success.com/processing-large-files-efficiently-java-part-1/
