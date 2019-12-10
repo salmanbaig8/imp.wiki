@@ -28,3 +28,5 @@ public class AppConfig extends WebMvcConfigurerAdapter {
 		};
 	}
 }
+
+why not to create interface for controllers:https://dzone.com/articles/spring-controllers-implementing-interfaces
