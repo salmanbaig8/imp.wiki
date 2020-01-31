@@ -21,6 +21,6 @@ Arrays.asList(uploadFile).stream().parallel().
 							}
 						}
 
-curl -k -v -H "Content-Type:multipart/form-data" -F "Model=@mydata.json;type=application/json" -F "uploadFile=@C:/Users/vn50e4z/KV/Project/SampleFiles/1mb.doc;type=text/plain" 'https://localhost:9443/uploadDocument'
+curl -k -v -H "Content-Type:multipart/form-data" -F "Model=@mydata.json;type=application/json" -F "uploadFile=@C:/Users/vn50e4z/KV/Project/SampleFiles/1mb.doc;type=text/plain" 'url/uploadDocument'
 
 
