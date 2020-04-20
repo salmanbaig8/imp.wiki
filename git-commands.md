@@ -4,3 +4,7 @@
 "git push origin master" - this command pushes your bug-free version to the remote repository master.
 
 https://nvie.com/posts/a-successful-git-branching-model/
+
+Renaming a local branch:git branch -m gta_SpringBoot_AzureFunction cache-poc-GTA
+Forcing cred reset:git config --global credential.useHttpPath true
+git checkout -b <branch name>
