@@ -7,3 +7,7 @@ https://github.com/springframeworkguru/spring5-mvc-rest/blob/swagger-meta-data/s
 https://github.com/springframeworkguru/spring5-mvc-rest/blob/swagger-config/pom.xml
 
 https://github.com/springframeworkguru/spring5-recipe-app/tree/bootstrap-css
+
+https://github.com/springframeworkguru/spring5-recipe-app/blob/introduction-to-junit/src/test/java/guru/springframework/domain/CategoryTest.java
+
+https://github.com/springframeworkguru/spring5-recipe-app/blob/using-mockito-mocks/src/test/java/guru/springframework/services/RecipeServiceImplTest.java
