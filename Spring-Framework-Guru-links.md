@@ -11,3 +11,11 @@ https://github.com/springframeworkguru/spring5-recipe-app/tree/bootstrap-css
 https://github.com/springframeworkguru/spring5-recipe-app/blob/introduction-to-junit/src/test/java/guru/springframework/domain/CategoryTest.java
 
 https://github.com/springframeworkguru/spring5-recipe-app/blob/using-mockito-mocks/src/test/java/guru/springframework/services/RecipeServiceImplTest.java
+
+https://github.com/springframeworkguru/spring5-recipe-app/blob/using-mockito-mocks/src/test/java/guru/springframework/services/RecipeServiceImplTest.java
+
+https://github.com/springframeworkguru/spring5-recipe-app/tree/mockiot-argument-capture
+
+https://github.com/springframeworkguru/spring5-recipe-app/tree/spring-integration-test
+
+https://github.com/springframeworkguru/spring5-recipe-app/tree/maven-failsafe
