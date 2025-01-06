@@ -1,0 +1,1 @@
+ sudo apt-get install -y wget net-tools netcat-openbsd tar openjdk-17-jdk
